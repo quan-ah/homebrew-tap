@@ -1,6 +1,6 @@
 cask "soos" do
-  version "1.1.1"
-  sha256 "babcf4693f52141500fbf70604c8bae42d14c81651687ec2c3b5837cc16ab1e4"
+  version "1.1.2"
+  sha256 "f8b9886482dce17cd08325c64e9a8fe224c9335806d5a0a04d61a32aff956e4c"
 
   url "https://github.com/quan-ah/soos/releases/download/v#{version}/Soos.dmg"
   name "Soos"
